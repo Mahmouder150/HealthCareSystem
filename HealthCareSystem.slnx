@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HealthCareSystem.API/HealthCareSystem.API.csproj" DisplayName="HealthcareSystem.API" />
+  <Project Path="HealthcareSystem.Application/HealthcareSystem.Application.csproj" Id="a467dc68-a5fd-446e-91b9-d8ff025d32d4" />
+  <Project Path="HealthcareSystem.Domain/HealthcareSystem.Domain.csproj" Id="4b7195ff-2c39-4295-b6d5-eed4344aaf43" />
+  <Project Path="HealthcareSystem.Infrastructure/HealthcareSystem.Infrastructure.csproj" Id="854fba31-16ae-4f99-9f5d-ce802819daed" />
+</Solution>
